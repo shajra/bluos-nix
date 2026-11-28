@@ -9,7 +9,7 @@ let
       bluos-controller-linux,
       stdenv,
     }:
-    if stdenv.isDarwin then bluos-controller-darwin else bluos-controller-linux;
+    if stdenv.hostPlatform.isDarwin then bluos-controller-darwin else bluos-controller-linux;
 
 in
 withSystem system (
