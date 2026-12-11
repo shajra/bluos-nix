@@ -40,7 +40,11 @@ nix-project-lib.writeShellCheckedExe pname
     COMMAND=start
     DAEMON_NAME=blue_controller
     SCALE="$(
-        { echo "scale=1; $(xrdb -get dpi) / 115" | bc; } || echo 1
+        dpi="$(xrdb -get dpi 2>/dev/null || true)"
+        if [ -n "$dpi" ]
+        then echo "scale=1; $dpi / 115" | bc
+        else echo 1
+        fi
     )"
     ARGS=()
 
