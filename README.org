@@ -115,7 +115,6 @@ OPTIONS:
     -s --scale           DPI scaling factor
 
 #+end_example
-
 * Release
 
 The "main" branch of the repository on GitHub has the latest released version of

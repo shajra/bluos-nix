@@ -182,7 +182,6 @@ nix --experimental-features nix-command search --file . '' ^ | ansifilter
   BluOS Controller 4.18.0 (non-free)
 …
 #+end_example
-
 If you have disabled the =nix-command= feature, and typing out ~nix
 --extra-experimental-features nix-command~ is too verbose for your tastes,
 consider setting an alias in your shell such as the following:
@@ -249,7 +248,6 @@ nix --experimental-features \
     "pname": "bluos-controller-appimage",
 …
 #+end_example
-
 Additional data includes the package's name (from the “pname” field), a version
 string, and a textual description of the package.
 
@@ -309,7 +307,7 @@ nix-build --attr <<get("package-attr-long")>> .
 #+end_src
 
 #+RESULTS: nix-build
-: /nix/store/xcmchvl8byjhi3ndxwhmgzdqgis7jawg-bluos-controller
+: /nix/store/j2zibnb8jy1z8msp8g4v3izda9qrr39a-bluos-controller
 
 If we omit the path to a Nix file, =nix-build= will try to build =default.nix=
 in the current directory. If we omit the =--attr= option and argument,
@@ -332,7 +330,7 @@ readlink result*
 #+end_src
 
 #+RESULTS: nix-build-link
-: /nix/store/xcmchvl8byjhi3ndxwhmgzdqgis7jawg-bluos-controller
+: /nix/store/j2zibnb8jy1z8msp8g4v3izda9qrr39a-bluos-controller
 
 Following these symlinks, we can see the files the project provides:
 
@@ -611,7 +609,6 @@ nix --experimental-features nix-command \
   }
 }
 #+end_example
-
 And if we want to uninstall a program from our active profile, we do so by the
 package's name (“pname” above), in this case {{{package-name}}}:
 
