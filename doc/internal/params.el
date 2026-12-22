@@ -10,7 +10,7 @@
  ;; run-type must be "executable"
  (run-target-short     . "bluos-controller")
  ;; run-target-long will always prefix "bin/"
- (nix-latest           . "2.36.0")
+ (nix-latest           . "2.36.1")
  (nix-stable           . "2.35.6")
  (nixos-latest         . "26.11")
  (platforms            . "\n\
