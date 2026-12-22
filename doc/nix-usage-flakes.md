@@ -227,7 +227,7 @@ nix search nixpkgs 'gpu|opengl|accel' terminal
     * legacyPackages.x86_64-linux.rio (0.5.32)
       Hardware-accelerated GPU terminal emulator powered by WebGPU
     
-    * legacyPackages.x86_64-linux.wezterm (0-unstable-2026-11-29)
+    * legacyPackages.x86_64-linux.wezterm (0-unstable-2026-12-10)
       GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
     
     * legacyPackages.x86_64-linux.zutty (0.18-unstable-2026-11-16)
@@ -282,7 +282,7 @@ After a successful call of `nix build`, you'll see one or more symlinks for each
 readlink result*
 ```
 
-    /nix/store/j2zibnb8jy1z8msp8g4v3izda9qrr39a-bluos-controller
+    /nix/store/dnsks7yw2smfbzsq55i85niyqhf3p66n-bluos-controller
 
 Following these symlinks, we can see the files the project provides:
 
@@ -304,7 +304,7 @@ It's common to configure these “result” symlinks as ignored in source contro
 nix path-info .#bluos-controller
 ```
 
-    /nix/store/j2zibnb8jy1z8msp8g4v3izda9qrr39a-bluos-controller
+    /nix/store/dnsks7yw2smfbzsq55i85niyqhf3p66n-bluos-controller
 
 ## Running commands in a shell<a id="sec-4-6"></a>
 
@@ -417,7 +417,7 @@ nix shell --ignore-environment \
     --command which bluos-controller
 ```
 
-    /nix/store/j2zibnb8jy1z8msp8g4v3izda9qrr39a-bluos-controller/bin/bluos-controller
+    /nix/store/dnsks7yw2smfbzsq55i85niyqhf3p66n-bluos-controller/bin/bluos-controller
 
 What we do with local flake references can work just as well with remote flake references.
 
@@ -445,7 +445,7 @@ nix profile list
     Flake attribute:    packages.x86_64-linux.bluos-controller
     Original flake URL: git+file:///home/shajra/src/bluos-nix
     Locked flake URL:   git+file:///home/shajra/src/bluos-nix
-    Store paths:        /nix/store/j2zibnb8jy1z8msp8g4v3izda9qrr39a-bluos-controller
+    Store paths:        /nix/store/dnsks7yw2smfbzsq55i85niyqhf3p66n-bluos-controller
 
 If we want to uninstall a program from our profile, we can reference it by name:
 
